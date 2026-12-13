@@ -4,16 +4,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="keyword" content="English French Learning, Learn Education"/>
-    <meta name="copyright"content="Polytechnic">
+    <meta name="keyword" content="English French Learning, Learn Education" />
+    <meta name="copyright" content="Polytechnic">
     <meta name="author" content="Hussain, 202306530@student.polytechnic.bh">
     <meta name="reply-to" content="jaffar.almoathen@polytechnic.bh">
 
+    <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css" />
     <link rel="stylesheet" href="themes/Theme.min.css" />
-	<link rel="stylesheet" href="themes/jquery.mobile.icons.min.css" />
-    <!-- <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css" />  -->
-    <link id="theme" rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile.structure-1.4.5.min.css" />
-    <link rel="icon" type="image/x-icon" href="/images/arabic.png">
+    <link rel="stylesheet" href="themes/jquery.mobile.icons.min.css" />
+    <link rel="icon" type="image/x-icon" href="images/arabic.png">
     <script src="https://code.jquery.com/jquery-1.11.1.min.js"></script>
     <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
     <title>Learning Languages</title>
@@ -24,81 +23,43 @@
     <div data-role="page" id="pageone" data-theme="a">
         <div data-role="header" data-position="inline">
             <h1>Learning Languages</h1>
-            <label for="search" class="ui-hidden-accessible">Search:</label> 
-            <input type="search" name="search" id="search" placeholder="Search for content..."> 
+            <label for="search" class="ui-hidden-accessible">Search:</label>
+            <input type="search" name="search" id="search" placeholder="Search for content...">
             <a href="#" data-icon="gear" class="ui-btn-right">Options</a>
-
         </div>
+
         <div data-role="main" class="ui-content" data-theme="a">
-              <div class="slideshow-container">
-            <img class="mySlides" src="images/englishBook2.jpg" alt="english banner" height="500" height="500px" width="600px">
-            <img class="mySlides" src="images/german.jpg" alt="Dutch banner" height="500px" width="600px">
-            <img class="mySlides" src="images/third.jpg" alt="char banner" height="500px" width="600px">
-        </div>
-        
-
-
-      
-        <div data-role="collapsibleset">
-            <div data-role="collapsible">
-         
-              <div data-role="collapsible">
-          
+            <div class="slideshow-container">
+                <img class="mySlides" src="images/englishBook2.jpg" alt="english banner" height="500" width="600">
+                <img class="mySlides" src="images/german.jpg" alt="Dutch banner" height="500" width="600">
+                <img class="mySlides" src="images/third.jpg" alt="char banner" height="500" width="600">
             </div>
-            </div>
-   
-            <h2>Courses:</h2>
+
+            <div data-role="collapsibleset">
+                <div data-role="collapsible">
+                    <div data-role="collapsible"></div>
+                </div>
+
+                <h2>Courses:</h2>
                 <ul data-role="listview" data-inset="true">
-                <li data-role="list-divider">English</li> <li><a href="#">Jaffar</a></li>
-                <li><a href="#gram">Grammar</a></li>
-                <li data-role="list-divider">George</li> <li><a href="#">Nicolas</a></li>
-                <li><a href="#speak">Speaking</a></li>
-                <li data-role="list-divider">Chinese</li> <li><a href="#">Ahmed</a></li>
-                <li><a href="#write">Writing</a></li>
+                    <li data-role="list-divider">English</li>
+                    <li><a href="#">Jaffar</a></li>
+                    <li><a href="#gram">Grammar</a></li>
+                    <li data-role="list-divider">George</li>
+                    <li><a href="#">Nicolas</a></li>
+                    <li><a href="#speak">Speaking</a></li>
+                    <li data-role="list-divider">Chinese</li>
+                    <li><a href="#">Ahmed</a></li>
+                    <li><a href="#write">Writing</a></li>
                 </ul>
-
-    </div>
-    
-     
-
+            </div>
         </div>
 
         <div data-role="footer" data-position="fixed">
-            <nav data-role="navbar"> 
-                <ul>
-                    <li><a href="#pageone" class="ui-btn-active ui-state-persist" data-transition="slidefade" data-icon="home">Home</a></li>
-                    <li><a href="#pagetwo" data-transition="flip" data-icon="plus">subscription </a></li>
-                    <li><a href="#pagethree" data-transition="fade" data-icon="phone">Contact Us</a></li>
-                    <li><a href="#pagefour" data-transition="flow" data-icon="user">Profile</a></li>
-                    <li><a href="#pagefive" data-transition="flow" data-icon="info">About Us</a></li>
-
-                </ul>
-        </nav>
-            <p>Copyright &copy; 2025</p>
-        </div>
-         </div> <!-- end of /footer -->
-
-    <!-- subscription  -->
-    <div data-role="page" data-dialog="true" id="pagetwo">
-        <div data-role="header">
-        <h1>subscription </h1>
-        </div>
-        <div data-role="main" class="ui-content">
-            
-            <img src="images/subscription.jpg" alt="apple" width="400px">
-            <a href="#popup1" class="ui-btn ui-btn-inline ui-mini ui-icon-shop ui-btn-icon-right" style="background: rgb(15, 207, 220); color: white;" data-rel="popup" data-position-to="nav">Add to cart</a>
-              <a href="#pageTwo" class="ui-btn ui-mini ui-btnb" data-rel="back" data-transition="slide" style="background-color: rgb(41, 200, 192); color: white; fill: green; font-size: large;">Back</a>
-<div data-role="popup" id="popup1">
-    <p>the item has been added</p>
-</div>
-
-        </div>
-
-        <div data-role="footer">
             <nav data-role="navbar">
                 <ul>
-                    <li><a href="#pageone" data-transition="slidefade" data-icon="home">Home</a></li>
-                    <li><a href="#pagetwo" class="ui-btn-active ui-state-persist" data-transition="flip" data-icon="plus">subscription </a></li>
+                    <li><a href="#pageone" class="ui-btn-active ui-state-persist" data-transition="slidefade" data-icon="home">Home</a></li>
+                    <li><a href="#pagetwo" data-transition="flip" data-icon="plus">subscription</a></li>
                     <li><a href="#pagethree" data-transition="fade" data-icon="phone">Contact Us</a></li>
                     <li><a href="#pagefour" data-transition="flow" data-icon="user">Profile</a></li>
                     <li><a href="#pagefive" data-transition="flow" data-icon="info">About Us</a></li>
@@ -106,57 +67,85 @@
             </nav>
             <p>Copyright &copy; 2025</p>
         </div>
-    </div> <!-- end of /footer -->
+    </div> <!-- end of /pageone -->
+
+    <!-- subscription -->
+    <div data-role="page" data-dialog="true" id="pagetwo">
+        <div data-role="header">
+            <h1>subscription</h1>
+        </div>
+        <div data-role="main" class="ui-content">
+            <img src="images/subscription.jpg" alt="apple" width="400">
+            <a href="#popup1" class="ui-btn ui-btn-inline ui-mini ui-icon-shop ui-btn-icon-right" style="background: rgb(15, 207, 220); color: white;" data-rel="popup" data-position-to="nav">Add to cart</a>
+            <a href="#pageone" class="ui-btn ui-mini ui-btn-b" data-rel="back" data-transition="slide" style="background-color: rgb(41, 200, 192); color: white; fill: green; font-size: large;">Back</a>
+            <div data-role="popup" id="popup1">
+                <p>the item has been added</p>
+            </div>
+        </div>
+
+        <div data-role="footer" data-position="fixed">
+            <nav data-role="navbar">
+                <ul>
+                    <li><a href="#pageone" data-transition="slidefade" data-icon="home">Home</a></li>
+                    <li><a href="#pagetwo" class="ui-btn-active ui-state-persist" data-transition="flip" data-icon="plus">subscription</a></li>
+                    <li><a href="#pagethree" data-transition="fade" data-icon="phone">Contact Us</a></li>
+                    <li><a href="#pagefour" data-transition="flow" data-icon="user">Profile</a></li>
+                    <li><a href="#pagefive" data-transition="flow" data-icon="info">About Us</a></li>
+                </ul>
+            </nav>
+            <p>Copyright &copy; 2025</p>
+        </div>
+    </div> <!-- end of /pagetwo -->
+
     <!-- Contact Us -->
     <div data-role="page" id="pagethree">
         <div data-role="header">
-                      <h1>Contact Us</h1>
+            <h1>Contact Us</h1>
         </div>
         <div data-role="main" class="ui-content">
+            <img src="images/contactGuy.jpg" alt="Contact Guy Talk" width="400">
 
-            <img src="images/contactGuy.jpg" alt="Contact Guy Talk" width="400px">
-
-            <form method="post" action="demoform.asp"> 
-                <div class="ui-field-contain"> 
-                <label for="fullname">Full name:</label> 
-                <input type="text" name="fullname" id="fullname">        
-                <label for="bday">Date of Birth:</label> 
-                <input type="date" name="bday" id="bday"> 
-                <label for="email">E-mail:</label> 
-                <input type="email" name="email" id="email" placeholder="Your email..">  
-                <label for="info">Additional Information:</label> 
-                <textarea name="addinfo" id="info"></textarea> 
-                </div> 
+            <form method="post" action="demoform.asp">
                 <div class="ui-field-contain">
-                <fieldset data-role="controlgroup" data-type="horizontal"> 
-                    <legend>Choose your gender:</legend> 
-                    <label for="male">Male</label> 
-                    <input type="radio" name="gender" id="male" value="male"> 
-                    <label for="female">Female</label> 
-                    <input type="radio" name="gender" id="female" value="female">  
-                    </fieldset> 
+                    <label for="fullname">Full name:</label>
+                    <input type="text" name="fullname" id="fullname">
+                    <label for="bday">Date of Birth:</label>
+                    <input type="date" name="bday" id="bday">
+                    <label for="email">E-mail:</label>
+                    <input type="email" name="email" id="email" placeholder="Your email..">
+                    <label for="info">Additional Information:</label>
+                    <textarea name="addinfo" id="info"></textarea>
                 </div>
                 <div class="ui-field-contain">
-                    <fieldset data-role="controlgroup" data-type="horizontal"> 
-                        <legend>Choose as many Langauges as you'd like to issue:</legend> 
-                        <label for="Eng">English</label> 
-                        <input type="checkbox" name="favLang" id="Eng" value="English" checked> 
-                        <label for="germn">Dutch</label> 
-                        <input type="checkbox" name="favLang" id="germn" value="Dutch"> 
-                        <label for="chinz">Chinese</label> 
+                    <fieldset data-role="controlgroup" data-type="horizontal">
+                        <legend>Choose your gender:</legend>
+                        <label for="male">Male</label>
+                        <input type="radio" name="gender" id="male" value="male">
+                        <label for="female">Female</label>
+                        <input type="radio" name="gender" id="female" value="female">
+                    </fieldset>
+                </div>
+                <div class="ui-field-contain">
+                    <fieldset data-role="controlgroup" data-type="horizontal">
+                        <legend>Choose as many Langauges as you'd like to issue:</legend>
+                        <label for="Eng">English</label>
+                        <input type="checkbox" name="favLang" id="Eng" value="English" checked>
+                        <label for="germn">Dutch</label>
+                        <input type="checkbox" name="favLang" id="germn" value="Dutch">
+                        <label for="chinz">Chinese</label>
                         <input type="checkbox" name="favLang" id="chinz" value="Chinese">
-                    </fieldset> 
+                    </fieldset>
                 </div>
-                <input type="submit" data-inline="true" value="Submit"> 
-                </form>
-                <p><b>Note:</b> No Data will be shared outside the Orgnaization</p> 
-                  
+                <input type="submit" data-inline="true" value="Submit">
+            </form>
+            <p><b>Note:</b> No Data will be shared outside the Orgnaization</p>
         </div>
-        <div data-role="footer">
-            <nav data-role="navbar" class="" >
+
+        <div data-role="footer" data-position="fixed">
+            <nav data-role="navbar">
                 <ul>
                     <li><a href="#pageone" data-transition="slidefade" data-icon="home">Home</a></li>
-                    <li><a href="#pagetwo" data-transition="flip" data-icon="plus">subscription </a></li>
+                    <li><a href="#pagetwo" data-transition="flip" data-icon="plus">subscription</a></li>
                     <li><a href="#pagethree" class="ui-btn-active ui-state-persist" data-transition="fade" data-icon="phone">Contact Us</a></li>
                     <li><a href="#pagefour" data-transition="flow" data-icon="user">Profile</a></li>
                     <li><a href="#pagefive" data-transition="flow" data-icon="info">About Us</a></li>
@@ -164,57 +153,54 @@
             </nav>
             <p>Copyright &copy; 2025</p>
         </div>
-    </div> <!-- end of /footer -->
+    </div> <!-- end of /pagethree -->
+
     <!-- Profile -->
     <div data-role="page" id="pagefour">
         <div data-role="header">
-         <h1>Profile</h1>
+            <h1>Profile</h1>
         </div>
         <div data-role="main" class="ui-content">
-            <a href="#myPopup" data-rel="popup" class="ui-btn ui-btn-inline ui-corner-all ui-icon-check ui-btn-icon-left">Login</a> 
-            <div data-role="popup" id="myPopup" class="ui-content" style="min-width:250px;"> 
-            <form method="post" action="demoform.asp"> 
-            <div> 
-            <h3>Login information</h3> 
-            <label for="usrnm" class="ui-hidden-accessible">Username:</label> 
-            <input type="text" name="user" id="usrnm" placeholder="Username"> 
-            <label for="pswd" class="ui-hidden-accessible">Password:</label> 
-            <input type="password" name="passw" id="pswd" 
-            placeholder="Password"> 
-            <label for="log">Keep me logged in</label> 
-            <input type="checkbox" name="login" id="log" value="1" data
-            mini="true"> 
-            <input type="submit" data-inline="true" value="Log in"> 
-            </div> 
-            </form> 
-            </div> 
+            <a href="#myPopup" data-rel="popup" class="ui-btn ui-btn-inline ui-corner-all ui-icon-check ui-btn-icon-left">Login</a>
+            <div data-role="popup" id="myPopup" class="ui-content" style="min-width:250px;">
+                <form method="post" action="demoform.asp">
+                    <div>
+                        <h3>Login information</h3>
+                        <label for="usrnm" class="ui-hidden-accessible">Username:</label>
+                        <input type="text" name="user" id="usrnm" placeholder="Username">
+                        <label for="pswd" class="ui-hidden-accessible">Password:</label>
+                        <input type="password" name="passw" id="pswd" placeholder="Password">
+                        <label for="log">Keep me logged in</label>
+                        <input type="checkbox" name="login" id="log" value="1" data-mini="true">
+                        <input type="submit" data-inline="true" value="Log in">
+                    </div>
+                </form>
+            </div>
 
-                           <h2>My Email Account</h2>
-                            <ul data-role="listview" data-inset="true">
-                                <li data-role="collapsible" data-iconpos="right" data-inset="false">
-                                    <h2><li><a href="#">Inbox<span class="ui-li-count">25</span></a></li></h2>
-                                    <ul data-role="listview" data-theme="b">
-                                      
-                                             <li data-role="collapsible" data-iconpos="right" data-inset="false"> 
-                                                <h4> <li><a href="#">Heyy why you ignore my email!!!!</a></li></h4>
-                                                        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Asperiores maxime, minima accusantium dicta atque deserunt vero! Beatae, sit eos tenetur velit nihil, pariatur animi, iste labore quasi ipsam numquam vero!</p>
-                                        <li><a href="#">its imporant</a></li>
-                                        <li><a href="#">we need to meet right now</a></li>
-                                        <li><a href="#">view more emails...</a></li>
-                                    </ul>
-                                </li>
-                            
-                            <li><a href="#">Sent<span class="ui-li-count">432</span></a></li> 
-                            <li><a href="#">Trash<span class="ui-li-count">7</span></a></li>
-                            </ul>
-        
-
+            <h2>My Email Account</h2>
+            <ul data-role="listview" data-inset="true">
+                <li data-role="collapsible" data-iconpos="right" data-inset="false">
+                    <h2>Inbox <span class="ui-li-count">25</span></h2>
+                    <ul data-role="listview" data-theme="b">
+                        <li data-role="collapsible" data-iconpos="right" data-inset="false">
+                            <h4>Heyy why you ignore my email!!!!</h4>
+                            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Asperiores maxime, minima accusantium dicta atque deserunt vero! Beatae, sit eos tenetur velit nihil, pariatur animi, iste labore quasi ipsam numquam vero!</p>
+                        </li>
+                        <li><a href="#">its imporant</a></li>
+                        <li><a href="#">we need to meet right now</a></li>
+                        <li><a href="#">view more emails...</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">Sent<span class="ui-li-count">432</span></a></li>
+                <li><a href="#">Trash<span class="ui-li-count">7</span></a></li>
+            </ul>
         </div>
-        <div data-role="footer">
+
+        <div data-role="footer" data-position="fixed">
             <nav data-role="navbar">
                 <ul>
                     <li><a href="#pageone" data-transition="slidefade" data-icon="home">Home</a></li>
-                    <li><a href="#pagetwo" data-transition="flip" data-icon="plus">subscription </a></li>
+                    <li><a href="#pagetwo" data-transition="flip" data-icon="plus">subscription</a></li>
                     <li><a href="#pagethree" data-transition="fade" data-icon="phone">Contact Us</a></li>
                     <li><a href="#pagefour" class="ui-btn-active ui-state-persist" data-transition="flow" data-icon="user">Profile</a></li>
                     <li><a href="#pagefive" data-transition="flow" data-icon="info">About Us</a></li>
@@ -222,127 +208,115 @@
             </nav>
             <p>Copyright &copy; 2025</p>
         </div>
+    </div> <!-- end of /pagefour -->
 
-    </div> <!-- end of /footer -->
-
-          <div data-role="page" id="pagefive">
- 
+    <!-- About Us -->
+    <div data-role="page" id="pagefive">
         <div data-role="header">
             <h1>About</h1>
-  
-        </div><!-- /header -->
- 
+        </div>
+
         <div role="main" class="ui-content">
             <p id="changeBtn">
                 At Learning Language, we believe that learning a new language opens doors—to new cultures, new friendships, and new opportunities. Our goal is to make that journey enjoyable and meaningful for everyone. Whether you're learning for travel, work, or personal growth, we offer lessons that are practical, fun, and easy to follow. We're here to support you every step of the way, with real-life conversations and helpful tools that bring language learning into your everyday life. Join our community and start your language adventure today!
             </p>
             <button type="button" onclick="changeParg()">Finish Reading?</button>
-        </div><!-- /content -->
- 
-        <div data-role="footer">
-                   <nav data-role="navbar" data-position="fixed">
+        </div>
+
+        <div data-role="footer" data-position="fixed">
+            <nav data-role="navbar">
                 <ul>
                     <li><a href="#pageone" data-transition="slidefade" data-icon="home">Home</a></li>
-                    <li><a href="#pagetwo" data-transition="flip" data-icon="plus">subscription </a></li>
+                    <li><a href="#pagetwo" data-transition="flip" data-icon="plus">subscription</a></li>
                     <li><a href="#pagethree" data-transition="fade" data-icon="phone">Contact Us</a></li>
                     <li><a href="#pagefour" data-transition="flow" data-icon="user">Profile</a></li>
-                     <li><a href="#pagefive" class="ui-btn-active ui-state-persist" data-transition="flow" data-icon="info">About Us</a></li>
+                    <li><a href="#pagefive" class="ui-btn-active ui-state-persist" data-transition="flow" data-icon="info">About Us</a></li>
                 </ul>
-            </nav><!--navbar-->
+            </nav>
             <p>Copyright &copy; 2025</p>
-        </div><!-- /footer -->
- 
-    </div><!-- /page -->
+        </div>
+    </div> <!-- end of /pagefive -->
 
-              <div data-role="page" id="gram">
-                 <div data-role="panel" id="myPanel" ddata-swipe-close="false" data-display="overlay" data-position="right">
-        <h2>Tips</h2>
-        <p>English Course is Recommended</p>
-        <img src="images/englishBook.jpg" alt="englsih" width="200px">
-         <a href="#gram" data-rel="close" class="ui-btn ui-btn-inline">Close Panel</a>
+    <!-- Grammar -->
+    <div data-role="page" id="gram">
+        <div data-role="panel" id="myPanel" data-swipe-close="false" data-display="overlay" data-position="right">
+            <h2>Tips</h2>
+            <p>English Course is Recommended</p>
+            <img src="images/englishBook.jpg" alt="english" width="200">
+            <a href="#gram" data-rel="close" class="ui-btn ui-btn-inline">Close Panel</a>
         </div>
         <div data-role="header">
             <h1>English</h1>
-  
-        </div><!-- /header -->
- 
+        </div>
+
         <div role="main" class="ui-content">
-            <p>
-               Join us in Interseting English Langage Learning
-            </p>
-                    <a href="#myPanel" class="ui-btn ui-btn-inline ui-corner-all ui-shadow">Details</a>
-        </div><!-- /content -->
- 
-        <div data-role="footer">
-                   <nav data-role="navbar" data-position="fixed">
+            <p>Join us in Interseting English Langage Learning</p>
+            <a href="#myPanel" class="ui-btn ui-btn-inline ui-corner-all ui-shadow">Details</a>
+        </div>
+
+        <div data-role="footer" data-position="fixed">
+            <nav data-role="navbar">
                 <ul>
                     <li><a href="#pageone" data-transition="slidefade" data-icon="home">Home</a></li>
-                    <li><a href="#pagetwo" data-transition="flip" data-icon="plus">subscription </a></li>
+                    <li><a href="#pagetwo" data-transition="flip" data-icon="plus">subscription</a></li>
                     <li><a href="#pagethree" data-transition="fade" data-icon="phone">Contact Us</a></li>
                     <li><a href="#pagefour" data-transition="flow" data-icon="user">Profile</a></li>
-                     <li><a href="#pagefive"  data-transition="flow" data-icon="info">About Us</a></li>
+                    <li><a href="#pagefive" data-transition="flow" data-icon="info">About Us</a></li>
                 </ul>
-            </nav><!--navbar-->
+            </nav>
             <p>Copyright &copy; 2025</p>
-        </div><!-- /footer -->
- 
-    </div><!-- /page -->
-              <div data-role="page" id="speak">
- 
+        </div>
+    </div> <!-- end of /gram -->
+
+    <!-- Speaking -->
+    <div data-role="page" id="speak">
         <div data-role="header">
             <h1>George</h1>
-  
-        </div><!-- /header -->
- 
+        </div>
+
         <div role="main" class="ui-content">
-            <p>
-               Join us in Interseting George Langage Learning
-            </p>
-        </div><!-- /content -->
- 
-        <div data-role="footer">
-                   <nav data-role="navbar" data-position="fixed">
+            <p>Join us in Interseting George Langage Learning</p>
+        </div>
+
+        <div data-role="footer" data-position="fixed">
+            <nav data-role="navbar">
                 <ul>
                     <li><a href="#pageone" data-transition="slidefade" data-icon="home">Home</a></li>
-                    <li><a href="#pagetwo" data-transition="flip" data-icon="plus">subscription </a></li>
+                    <li><a href="#pagetwo" data-transition="flip" data-icon="plus">subscription</a></li>
                     <li><a href="#pagethree" data-transition="fade" data-icon="phone">Contact Us</a></li>
                     <li><a href="#pagefour" data-transition="flow" data-icon="user">Profile</a></li>
-                     <li><a href="#pagefive"  data-transition="flow" data-icon="info">About Us</a></li>
+                    <li><a href="#pagefive" data-transition="flow" data-icon="info">About Us</a></li>
                 </ul>
-            </nav><!--navbar-->
+            </nav>
             <p>Copyright &copy; 2025</p>
-        </div><!-- /footer -->
- 
-    </div><!-- /page -->
+        </div>
+    </div> <!-- end of /speak -->
 
-              <div data-role="page" id="write">
- 
+    <!-- Writing -->
+    <div data-role="page" id="write">
         <div data-role="header">
             <h1>Chinese</h1>
-  
-        </div><!-- /header -->
- 
+        </div>
+
         <div role="main" class="ui-content">
-            <p>
-              Join us in Interseting Chinese Langage Learning
-            </p>
-        </div><!-- /content -->
- 
-        <div data-role="footer">
-                   <nav data-role="navbar" data-position="fixed">
+            <p>Join us in Interseting Chinese Langage Learning</p>
+        </div>
+
+        <div data-role="footer" data-position="fixed">
+            <nav data-role="navbar">
                 <ul>
                     <li><a href="#pageone" data-transition="slidefade" data-icon="home">Home</a></li>
-                    <li><a href="#pagetwo" data-transition="flip" data-icon="plus">subscription </a></li>
+                    <li><a href="#pagetwo" data-transition="flip" data-icon="plus">subscription</a></li>
                     <li><a href="#pagethree" data-transition="fade" data-icon="phone">Contact Us</a></li>
                     <li><a href="#pagefour" data-transition="flow" data-icon="user">Profile</a></li>
-                     <li><a href="#pagefive"  data-transition="flow" data-icon="info">About Us</a></li>
+                    <li><a href="#pagefive" data-transition="flow" data-icon="info">About Us</a></li>
                 </ul>
-            </nav><!--navbar-->
+            </nav>
             <p>Copyright &copy; 2025</p>
-        </div><!-- /footer -->
- 
-    </div><!-- /page -->
+        </div>
+    </div> <!-- end of /write -->
 
-</body>
     <script src="index.js"></script>
+</body>
+
 </html>
